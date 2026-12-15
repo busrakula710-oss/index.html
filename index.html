@@ -13,20 +13,20 @@
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#E8EEF3; --surface:#F6F9FB; --ink:#14212B; --muted:#4D5E6B;
-  --accent:#2447D6; --accent-ink:#FFFFFF; --mark:#F2B84B; --line:#C5D1DA;
+  --bg:#FFFFFF; --surface:#F4F4F4; --ink:#111111; --muted:#555555;
+  --accent:#111111; --accent-ink:#FFFFFF; --mark:#D9D9D9; --line:#CCCCCC;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0F1A22; --surface:#17252F; --ink:#E7EEF3; --muted:#9BAEBB;
-    --accent:#7F9BFF; --accent-ink:#0F1A22; --mark:#F2B84B; --line:#2B3E4B;
+    --bg:#111111; --surface:#1C1C1C; --ink:#F2F2F2; --muted:#A0A0A0;
+    --accent:#F2F2F2; --accent-ink:#111111; --mark:#444444; --line:#333333;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0F1A22; --surface:#17252F; --ink:#E7EEF3; --muted:#9BAEBB;
-  --accent:#7F9BFF; --accent-ink:#0F1A22; --mark:#F2B84B; --line:#2B3E4B;
+  --bg:#111111; --surface:#1C1C1C; --ink:#F2F2F2; --muted:#A0A0A0;
+  --accent:#F2F2F2; --accent-ink:#111111; --mark:#444444; --line:#333333;
   color-scheme:dark;
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
@@ -42,7 +42,7 @@ header.top strong{font-weight:800}
 nav a{margin-left:1.25rem;text-decoration:none;color:var(--muted)}
 nav a:hover{color:var(--ink)}
 .hero{padding:clamp(3rem,10vw,7rem) 0 clamp(3rem,8vw,5rem)}
-.hero h1{font-size:clamp(3rem,13vw,9.5rem);line-height:.92;letter-spacing:-.04em;font-weight:800;margin:0}
+.hero h1{font-size:clamp(2.2rem,7vw,4.5rem);color:var(--accent);line-height:1;letter-spacing:-.04em;font-weight:800;margin:0}
 .hero h1 span{display:block;color:var(--accent)}
 .hero p{max-width:34rem;margin:2rem 0 0;font-size:1.25rem;color:var(--muted)}
 .hero p mark{background:linear-gradient(transparent 55%,var(--mark) 55%);color:var(--ink);padding:0 .1em}
@@ -51,7 +51,7 @@ nav a:hover{color:var(--ink)}
   background:var(--accent);color:var(--accent-ink)}
 .btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 section{padding:3.5rem 0;border-top:2px solid var(--ink)}
-h2{font-size:clamp(1.8rem,5vw,2.8rem);letter-spacing:-.02em;margin:0 0 1.5rem;line-height:1.1}
+h2{color:var(--accent);font-size:clamp(1.8rem,5vw,2.8rem);letter-spacing:-.02em;margin:0 0 1.5rem;line-height:1.1}
 .about{display:grid;gap:2rem;grid-template-columns:1fr}
 .about p{margin:0 0 1rem;max-width:40rem}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
